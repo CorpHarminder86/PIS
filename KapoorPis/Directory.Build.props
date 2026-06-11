@@ -1,0 +1,21 @@
+<Project>
+  <!--
+    Common build settings for the Kapoor PIS modernization solution.
+    Lives under /KapoorPis so it does NOT leak into the legacy .NET 4.0
+    projects (HRService, HRManagement) at the repository root.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+
+    <Company>Merino Services Limited</Company>
+    <Product>Kapoor PIS</Product>
+    <Authors>Merino Services Limited</Authors>
+    <NeutralLanguage>en-IN</NeutralLanguage>
+  </PropertyGroup>
+</Project>

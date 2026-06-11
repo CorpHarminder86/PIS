@@ -1,0 +1,361 @@
+{
+  "SpName": "ED_Master_CustomGroup_All",
+  "Parameters": [
+    {
+      "Name": "CstmGroupCode",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    },
+    {
+      "Name": "CstmGroupName",
+      "SqlType": "varchar",
+      "MaxLength": 100,
+      "IsOutput": false
+    },
+    {
+      "Name": "CatCode",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "DesgCode",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "GenderCode",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "GradeCode",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "CadreCode",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "CreatedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    },
+    {
+      "Name": "ModifiedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    },
+    {
+      "Name": "IsDeleted",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "QryType",
+      "SqlType": "varchar",
+      "MaxLength": 30,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "Insert": [
+      {
+        "Name": "CstmGroupCode",
+        "SqlType": "varchar",
+        "IsNullable": false
+      },
+      {
+        "Name": "CstmGroupName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CatCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "DesgCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "GradeCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "GenderCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CadreCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Status",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsDeleted",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "CstmGroupId",
+        "SqlType": "int",
+        "IsNullable": false
+      }
+    ],
+    "BindGrid": [
+      {
+        "Name": "CstmGroupCode",
+        "SqlType": "varchar",
+        "IsNullable": false
+      },
+      {
+        "Name": "CstmGroupName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CatCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "DesgCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "GradeCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "GenderCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CadreCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Status",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsDeleted",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "CstmGroupId",
+        "SqlType": "int",
+        "IsNullable": false
+      }
+    ],
+    "Delete": [
+      {
+        "Name": "CstmGroupCode",
+        "SqlType": "varchar",
+        "IsNullable": false
+      },
+      {
+        "Name": "CstmGroupName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CatCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "DesgCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "GradeCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "GenderCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CadreCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Status",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsDeleted",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "CstmGroupId",
+        "SqlType": "int",
+        "IsNullable": false
+      }
+    ],
+    "CheckExist": [
+      {
+        "Name": "CstmGroupCode",
+        "SqlType": "varchar",
+        "IsNullable": false
+      },
+      {
+        "Name": "CstmGroupName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CatCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "DesgCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "GradeCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "GenderCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CadreCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Status",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsDeleted",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "CstmGroupId",
+        "SqlType": "int",
+        "IsNullable": false
+      }
+    ]
+  }
+}

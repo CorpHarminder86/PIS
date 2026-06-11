@@ -1,0 +1,277 @@
+{
+  "SpName": "ED_Master_WorkCenter_All",
+  "Parameters": [
+    {
+      "Name": "id",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "CostID",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "Code",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "Name",
+      "SqlType": "varchar",
+      "MaxLength": 200,
+      "IsOutput": false
+    },
+    {
+      "Name": "IsActive",
+      "SqlType": "bit",
+      "MaxLength": 1,
+      "IsOutput": false
+    },
+    {
+      "Name": "QryType",
+      "SqlType": "varchar",
+      "MaxLength": 100,
+      "IsOutput": false
+    },
+    {
+      "Name": "CreatedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "BindGrid": [
+      {
+        "Name": "WoCenID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "CostID",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsActive",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CostName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "Search": [
+      {
+        "Name": "WoCenID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "CostID",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsActive",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CostName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "CheckExist": [
+      {
+        "Name": "WoCenID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "CostID",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsActive",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CostName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "CheckExistEdit": [
+      {
+        "Name": "WoCenID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "CostID",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsActive",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CostName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ]
+  }
+}

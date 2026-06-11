@@ -1,0 +1,87 @@
+@page "/reports"
+@attribute [Authorize]
+@inject KapoorPis.Client.Reports.IReportsApi Api
+@inject IJSRuntime JS
+@inject ISnackbar Snackbar
+
+<PageTitle>Reports · Kapoor PIS</PageTitle>
+
+<MudText Typo="Typo.h4" GutterBottom="true">Reports</MudText>
+<MudText Typo="Typo.body2" Class="mud-text-secondary mb-4">
+    All @_reports.Count legacy RDLC layouts are deployed unchanged and render server-side
+    (Microsoft.Reporting.NETCore). The Absenteeism report below is the Phase-5 fidelity proof;
+    the remaining parameter forms are wired per report during Phase 5 rollout.
+</MudText>
+
+<MudGrid>
+    <MudItem xs="12" md="5">
+        <MudPaper Class="pa-4" Elevation="2">
+            <MudText Typo="Typo.h6" GutterBottom="true">Absenteeism report (proof)</MudText>
+            <MudNumericField @bind-Value="_compId" Label="Company ID" Class="mb-3" />
+            <MudNumericField @bind-Value="_year" Label="Year" Class="mb-3" />
+            <MudNumericField @bind-Value="_month" Label="Month" Min="1" Max="12" Class="mb-3" />
+            <MudButton Variant="Variant.Filled" Color="Color.Primary" Disabled="_busy"
+                       StartIcon="@Icons.Material.Filled.PictureAsPdf" OnClick="@(() => DownloadAsync("pdf"))">
+                PDF
+            </MudButton>
+            <MudButton Variant="Variant.Outlined" Color="Color.Primary" Disabled="_busy" Class="ml-2"
+                       StartIcon="@Icons.Material.Filled.GridOn" OnClick="@(() => DownloadAsync("excel"))">
+                Excel
+            </MudButton>
+        </MudPaper>
+    </MudItem>
+    <MudItem xs="12" md="7">
+        <MudPaper Class="pa-4" Elevation="2" Style="max-height:520px;overflow-y:auto">
+            <MudText Typo="Typo.h6" GutterBottom="true">Deployed report definitions</MudText>
+            <MudList T="string" Dense="true">
+                @foreach (var r in _reports)
+                {
+                    <MudListItem T="string" Icon="@Icons.Material.Filled.Description">@r</MudListItem>
+                }
+            </MudList>
+        </MudPaper>
+    </MudItem>
+</MudGrid>
+
+@code {
+    private IReadOnlyList<string> _reports = [];
+    private int _compId = 5;
+    private int _year = DateTime.Today.Year;
+    private int _month = DateTime.Today.Month;
+    private bool _busy;
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            _reports = await Api.ListAsync();
+        }
+        catch (Exception ex)
+        {
+            Snackbar.Add($"Could not load report list: {ex.Message}", Severity.Error);
+        }
+    }
+
+    private async Task DownloadAsync(string format)
+    {
+        _busy = true;
+        try
+        {
+            var (bytes, name) = await Api.AbsenteeismAsync(_compId, _year, _month, format);
+            await JS.InvokeVoidAsync("pisDownloadFile", name,
+                format == "excel"
+                    ? "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+                    : "application/pdf",
+                Convert.ToBase64String(bytes));
+            Snackbar.Add($"{name} downloaded.", Severity.Success);
+        }
+        catch (Exception ex)
+        {
+            Snackbar.Add($"Render failed: {ex.Message}", Severity.Error);
+        }
+        finally
+        {
+            _busy = false;
+        }
+    }
+}

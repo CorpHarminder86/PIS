@@ -1,0 +1,231 @@
+{
+  "SpName": "ED_Master_Department_All",
+  "Parameters": [
+    {
+      "Name": "id",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "Code",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "Name",
+      "SqlType": "varchar",
+      "MaxLength": 200,
+      "IsOutput": false
+    },
+    {
+      "Name": "IsActive",
+      "SqlType": "bit",
+      "MaxLength": 1,
+      "IsOutput": false
+    },
+    {
+      "Name": "QryType",
+      "SqlType": "varchar",
+      "MaxLength": 100,
+      "IsOutput": false
+    },
+    {
+      "Name": "CreatedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "BindGrid": [
+      {
+        "Name": "DeptID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar(10)",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsActive",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      }
+    ],
+    "Search": [
+      {
+        "Name": "DeptID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar(10)",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsActive",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      }
+    ],
+    "CheckExist": [
+      {
+        "Name": "DeptID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar(10)",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsActive",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      }
+    ],
+    "CheckExistEdit": [
+      {
+        "Name": "DeptID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar(10)",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsActive",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      }
+    ]
+  }
+}

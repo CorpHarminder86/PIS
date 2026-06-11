@@ -1,0 +1,109 @@
+{
+  "SpName": "ED_Master_State_All",
+  "Parameters": [
+    {
+      "Name": "id",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "CountryId",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "StCode",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "name",
+      "SqlType": "varchar",
+      "MaxLength": 200,
+      "IsOutput": false
+    },
+    {
+      "Name": "QryType",
+      "SqlType": "varchar",
+      "MaxLength": 100,
+      "IsOutput": false
+    },
+    {
+      "Name": "CreatedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "BindGrid": [
+      {
+        "Name": "StateID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "StateCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "StateName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CountryName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "CheckExist": [
+      {
+        "Name": "StateID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "StateCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "StateName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CountryName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "Search": [
+      {
+        "Name": "StateID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "StateCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "StateName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CountryName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ]
+  }
+}

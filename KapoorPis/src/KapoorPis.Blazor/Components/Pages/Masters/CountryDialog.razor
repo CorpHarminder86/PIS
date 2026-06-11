@@ -1,0 +1,62 @@
+@inject ICountryApi Api
+@inject ISnackbar Snackbar
+
+<MudDialog>
+    <DialogContent>
+        <MudForm @ref="_form">
+            <MudTextField @bind-Value="Model.CounCode" Label="Country code" Required="true"
+                          RequiredError="Country code is required" MaxLength="10" Class="mb-3" />
+            <MudTextField @bind-Value="Model.Name" Label="Name" Required="true"
+                          RequiredError="Name is required" MaxLength="100" Class="mb-3" />
+            <MudTextField @bind-Value="Model.Nationality" Label="Nationality" MaxLength="100" />
+        </MudForm>
+    </DialogContent>
+    <DialogActions>
+        <MudButton OnClick="Cancel">Cancel</MudButton>
+        <MudButton Color="Color.Primary" Variant="Variant.Filled" OnClick="SaveAsync" Disabled="_busy">
+            Save
+        </MudButton>
+    </DialogActions>
+</MudDialog>
+
+@code {
+    [CascadingParameter] private IMudDialogInstance MudDialog { get; set; } = default!;
+
+    [Parameter] public CountryRequest Model { get; set; } = new();
+
+    private MudForm _form = default!;
+    private bool _busy;
+
+    private bool IsEdit => Model.Id > 0;
+
+    private async Task SaveAsync()
+    {
+        await _form.Validate();
+        if (!_form.IsValid)
+            return;
+
+        _busy = true;
+        try
+        {
+            var result = IsEdit
+                ? await Api.UpdateAsync(Model)
+                : await Api.CreateAsync(Model);
+
+            if (result?.Success == true)
+            {
+                Snackbar.Add(IsEdit ? "Country updated." : "Country created.", Severity.Success);
+                MudDialog.Close(DialogResult.Ok(true));
+            }
+            else
+            {
+                Snackbar.Add(result?.Message ?? "Save failed.", Severity.Error);
+            }
+        }
+        finally
+        {
+            _busy = false;
+        }
+    }
+
+    private void Cancel() => MudDialog.Cancel();
+}

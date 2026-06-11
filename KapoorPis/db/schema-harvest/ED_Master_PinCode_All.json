@@ -1,0 +1,115 @@
+{
+  "SpName": "ED_Master_PinCode_All",
+  "Parameters": [
+    {
+      "Name": "id",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "CityId",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "PinCode",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "type",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "Postoffice",
+      "SqlType": "varchar",
+      "MaxLength": 100,
+      "IsOutput": false
+    },
+    {
+      "Name": "QryType",
+      "SqlType": "varchar",
+      "MaxLength": 100,
+      "IsOutput": false
+    },
+    {
+      "Name": "CreatedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "BindGrid": [
+      {
+        "Name": "PinCodeID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "PinCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CityName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Postoffice",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "CheckExist": [
+      {
+        "Name": "PinCodeID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "PinCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CityName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Postoffice",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "Search": [
+      {
+        "Name": "PinCodeID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "PinCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CityName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Postoffice",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "SpName": "ED_Master_GlobalLanguage_All",
+  "Parameters": [
+    {
+      "Name": "CompID",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "QryType",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "BindGrid": [
+      {
+        "Name": "GlLangID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "LangCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "LangName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ContName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "CompGbLang": [
+      {
+        "Name": "GlLangID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "LangCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "LangName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ContName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ]
+  }
+}

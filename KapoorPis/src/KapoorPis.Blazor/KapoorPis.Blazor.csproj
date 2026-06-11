@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <PackageReference Include="MudBlazor" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\KapoorPis.Domain\KapoorPis.Domain.csproj" />
+    <ProjectReference Include="..\KapoorPis.Client\KapoorPis.Client.csproj" />
+  </ItemGroup>
+</Project>

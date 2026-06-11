@@ -1,0 +1,61 @@
+{
+  "SpName": "ED_Master_LeaveType_All",
+  "Parameters": [
+    {
+      "Name": "QryType",
+      "SqlType": "varchar",
+      "MaxLength": 100,
+      "IsOutput": false
+    },
+    {
+      "Name": "CreatedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "BindGrid": [
+      {
+        "Name": "MsLvTypID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar(20)",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      }
+    ]
+  }
+}

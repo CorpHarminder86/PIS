@@ -1,0 +1,283 @@
+{
+  "SpName": "ED_Master_Address_Search",
+  "Parameters": [
+    {
+      "Name": "TypId",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "CompID",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "CompAddTypID",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "EmpID",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "EmpAddTypID",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "Code",
+      "SqlType": "varchar",
+      "MaxLength": 20,
+      "IsOutput": false
+    },
+    {
+      "Name": "name",
+      "SqlType": "varchar",
+      "MaxLength": 200,
+      "IsOutput": false
+    },
+    {
+      "Name": "Add1",
+      "SqlType": "varchar",
+      "MaxLength": 500,
+      "IsOutput": false
+    },
+    {
+      "Name": "Add2",
+      "SqlType": "varchar",
+      "MaxLength": 500,
+      "IsOutput": false
+    },
+    {
+      "Name": "Add3",
+      "SqlType": "varchar",
+      "MaxLength": 500,
+      "IsOutput": false
+    },
+    {
+      "Name": "CityId",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "StateId",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "CountryId",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "PinCodeId",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "BindGrid": [
+      {
+        "Name": "AddContName",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompCode",
+        "SqlType": "varchar(20)",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompShortName",
+        "SqlType": "varchar(100)",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompAddTypCode",
+        "SqlType": "varchar(20)",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompAddTypName",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpCode",
+        "SqlType": "varchar(20)",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpName",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpAddTypCode",
+        "SqlType": "varchar(20)",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpAddTypName",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "AddFor",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpCodeName",
+        "SqlType": "varchar(223)",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpComp",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "Address",
+        "SqlType": "varchar(1506)",
+        "IsNullable": true
+      },
+      {
+        "Name": "CountryName",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "StateName",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "CityName",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "PinCode",
+        "SqlType": "varchar(15)",
+        "IsNullable": true
+      },
+      {
+        "Name": "MsAddID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "TypID",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompAddTypId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpAddTypId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "AddCode",
+        "SqlType": "varchar(20)",
+        "IsNullable": false
+      },
+      {
+        "Name": "AddName",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "ADD1",
+        "SqlType": "varchar(500)",
+        "IsNullable": true
+      },
+      {
+        "Name": "ADD2",
+        "SqlType": "varchar(500)",
+        "IsNullable": true
+      },
+      {
+        "Name": "ADD3",
+        "SqlType": "varchar(500)",
+        "IsNullable": true
+      },
+      {
+        "Name": "CityID",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "StateID",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "CountryID",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "PinCodeID",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "OthAddDet",
+        "SqlType": "varchar(500)",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      }
+    ]
+  }
+}

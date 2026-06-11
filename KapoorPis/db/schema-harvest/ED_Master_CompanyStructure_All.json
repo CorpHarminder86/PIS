@@ -1,0 +1,427 @@
+{
+  "SpName": "ED_Master_CompanyStructure_All",
+  "Parameters": [
+    {
+      "Name": "id",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "CompTyp",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "CompTypId",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "ParComp",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "ParCompId",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "Code",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    },
+    {
+      "Name": "Name",
+      "SqlType": "varchar",
+      "MaxLength": 200,
+      "IsOutput": false
+    },
+    {
+      "Name": "ShortName",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    },
+    {
+      "Name": "QryType",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    },
+    {
+      "Name": "CreatedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "GetData": [
+      {
+        "Name": "CompStrID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "CompTyp",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ShortName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ParentCompId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "ParentStrId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "TypeName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CodeName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "BindGrid": [
+      {
+        "Name": "CompStrID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "CompTyp",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ShortName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ParentCompId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "ParentStrId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "TypeName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CodeName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "Search": [
+      {
+        "Name": "CompStrID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "CompTyp",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ShortName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ParentCompId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "ParentStrId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "TypeName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CodeName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "CheckExist": [
+      {
+        "Name": "CompStrID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "CompTyp",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ShortName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ParentCompId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "ParentStrId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "TypeName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CodeName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "CheckExistEdit": [
+      {
+        "Name": "CompStrID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "CompTyp",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ShortName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ParentCompId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "ParentStrId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "TypeName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CodeName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ]
+  }
+}

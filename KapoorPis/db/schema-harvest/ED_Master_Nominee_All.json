@@ -1,0 +1,247 @@
+{
+  "SpName": "ED_Master_Nominee_All",
+  "Parameters": [
+    {
+      "Name": "id",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "Code",
+      "SqlType": "varchar",
+      "MaxLength": 20,
+      "IsOutput": false
+    },
+    {
+      "Name": "name",
+      "SqlType": "varchar",
+      "MaxLength": 200,
+      "IsOutput": false
+    },
+    {
+      "Name": "RelName",
+      "SqlType": "varchar",
+      "MaxLength": 500,
+      "IsOutput": false
+    },
+    {
+      "Name": "AddCode",
+      "SqlType": "varchar",
+      "MaxLength": 20,
+      "IsOutput": false
+    },
+    {
+      "Name": "DOB",
+      "SqlType": "datetime",
+      "MaxLength": 8,
+      "IsOutput": false
+    },
+    {
+      "Name": "RelTypID",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "TotalAmount",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    },
+    {
+      "Name": "IsResideWtHim",
+      "SqlType": "bit",
+      "MaxLength": 1,
+      "IsOutput": false
+    },
+    {
+      "Name": "QryType",
+      "SqlType": "varchar",
+      "MaxLength": 100,
+      "IsOutput": false
+    },
+    {
+      "Name": "CreatedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "BindGrid": [
+      {
+        "Name": "RelName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsReside",
+        "SqlType": "varchar",
+        "IsNullable": false
+      },
+      {
+        "Name": "NomID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "NomneCode",
+        "SqlType": "varchar",
+        "IsNullable": false
+      },
+      {
+        "Name": "SeqNo",
+        "SqlType": "varchar",
+        "IsNullable": false
+      },
+      {
+        "Name": "CodeName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "AddCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "DOB",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "RelTypID",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "TotalAmount",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsResideWtHim",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "CheckExist": [
+      {
+        "Name": "RelName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsReside",
+        "SqlType": "varchar",
+        "IsNullable": false
+      },
+      {
+        "Name": "NomID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "NomneCode",
+        "SqlType": "varchar",
+        "IsNullable": false
+      },
+      {
+        "Name": "SeqNo",
+        "SqlType": "varchar",
+        "IsNullable": false
+      },
+      {
+        "Name": "CodeName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "AddCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "DOB",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "RelTypID",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "TotalAmount",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsResideWtHim",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ]
+  }
+}

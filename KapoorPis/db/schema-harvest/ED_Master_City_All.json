@@ -1,0 +1,109 @@
+{
+  "SpName": "ED_Master_City_All",
+  "Parameters": [
+    {
+      "Name": "id",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "StateId",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "CityCode",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "name",
+      "SqlType": "varchar",
+      "MaxLength": 200,
+      "IsOutput": false
+    },
+    {
+      "Name": "QryType",
+      "SqlType": "varchar",
+      "MaxLength": 100,
+      "IsOutput": false
+    },
+    {
+      "Name": "CreatedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "BindGrid": [
+      {
+        "Name": "CityID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "CityCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CityName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "StateName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "CheckExist": [
+      {
+        "Name": "CityID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "CityCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CityName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "StateName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "Search": [
+      {
+        "Name": "CityID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "CityCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CityName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "StateName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ]
+  }
+}

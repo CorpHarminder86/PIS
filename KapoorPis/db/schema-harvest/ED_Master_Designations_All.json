@@ -1,0 +1,133 @@
+{
+  "SpName": "ED_Master_Designations_All",
+  "Parameters": [
+    {
+      "Name": "id",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "DeptCode",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "DeptName",
+      "SqlType": "varchar",
+      "MaxLength": 500,
+      "IsOutput": false
+    },
+    {
+      "Name": "Code",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "Name",
+      "SqlType": "varchar",
+      "MaxLength": 200,
+      "IsOutput": false
+    },
+    {
+      "Name": "ParentId",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "IsActive",
+      "SqlType": "bit",
+      "MaxLength": 1,
+      "IsOutput": false
+    },
+    {
+      "Name": "QryType",
+      "SqlType": "varchar",
+      "MaxLength": 100,
+      "IsOutput": false
+    },
+    {
+      "Name": "CreatedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "GetDepartment": [
+      {
+        "Name": "DesgID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      }
+    ],
+    "GetHierarcy": [
+      {
+        "Name": "DesgID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      }
+    ],
+    "BindGrid": [
+      {
+        "Name": "DesgID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      }
+    ],
+    "Search": [
+      {
+        "Name": "DesgID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      }
+    ],
+    "CheckExist": [
+      {
+        "Name": "DesgID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      }
+    ],
+    "CheckExistEdit": [
+      {
+        "Name": "DesgID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      }
+    ]
+  }
+}

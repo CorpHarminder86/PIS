@@ -1,0 +1,115 @@
+{
+  "SpName": "ED_Master_DocumentType_All",
+  "Parameters": [
+    {
+      "Name": "id",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "name",
+      "SqlType": "varchar",
+      "MaxLength": 200,
+      "IsOutput": false
+    },
+    {
+      "Name": "QryType",
+      "SqlType": "varchar",
+      "MaxLength": 100,
+      "IsOutput": false
+    },
+    {
+      "Name": "CreatedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "BindGrid": [
+      {
+        "Name": "DocTypID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "DocCode",
+        "SqlType": "varchar(20)",
+        "IsNullable": true
+      },
+      {
+        "Name": "DocName",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      }
+    ],
+    "CheckExist": [
+      {
+        "Name": "DocTypID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "DocCode",
+        "SqlType": "varchar(20)",
+        "IsNullable": true
+      },
+      {
+        "Name": "DocName",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      }
+    ]
+  }
+}

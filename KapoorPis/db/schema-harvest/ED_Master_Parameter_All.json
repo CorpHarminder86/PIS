@@ -1,0 +1,310 @@
+{
+  "SpName": "ED_Master_Parameter_All",
+  "Parameters": [
+    {
+      "Name": "id",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "Code",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "Name",
+      "SqlType": "varchar",
+      "MaxLength": 200,
+      "IsOutput": false
+    },
+    {
+      "Name": "Descrp",
+      "SqlType": "varchar",
+      "MaxLength": 200,
+      "IsOutput": false
+    },
+    {
+      "Name": "Type",
+      "SqlType": "varchar",
+      "MaxLength": 200,
+      "IsOutput": false
+    },
+    {
+      "Name": "Int_Value",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "Dec_Value",
+      "SqlType": "decimal",
+      "MaxLength": 9,
+      "IsOutput": false
+    },
+    {
+      "Name": "Date_Value",
+      "SqlType": "datetime",
+      "MaxLength": 8,
+      "IsOutput": false
+    },
+    {
+      "Name": "Str_Value",
+      "SqlType": "varchar",
+      "MaxLength": 500,
+      "IsOutput": false
+    },
+    {
+      "Name": "CompCategory",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "QryType",
+      "SqlType": "varchar",
+      "MaxLength": 100,
+      "IsOutput": false
+    },
+    {
+      "Name": "CreatedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "BindGrid": [
+      {
+        "Name": "ParamID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Descrp",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "DataType",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Int_Value",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "Dec_Value",
+        "SqlType": "decimal",
+        "IsNullable": true
+      },
+      {
+        "Name": "Date_Value",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "Str_Value",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompCategory",
+        "SqlType": "int",
+        "IsNullable": true
+      }
+    ],
+    "GetValue": [
+      {
+        "Name": "ParamID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Descrp",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "DataType",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Int_Value",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "Dec_Value",
+        "SqlType": "decimal",
+        "IsNullable": true
+      },
+      {
+        "Name": "Date_Value",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "Str_Value",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompCategory",
+        "SqlType": "int",
+        "IsNullable": true
+      }
+    ],
+    "CheckExist": [
+      {
+        "Name": "ParamID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Descrp",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "DataType",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Int_Value",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "Dec_Value",
+        "SqlType": "decimal",
+        "IsNullable": true
+      },
+      {
+        "Name": "Date_Value",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "Str_Value",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompCategory",
+        "SqlType": "int",
+        "IsNullable": true
+      }
+    ]
+  }
+}

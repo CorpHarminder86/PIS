@@ -1,0 +1,163 @@
+{
+  "SpName": "ED_Master_Designation_All",
+  "Parameters": [
+    {
+      "Name": "id",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "Code",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "name",
+      "SqlType": "varchar",
+      "MaxLength": 200,
+      "IsOutput": false
+    },
+    {
+      "Name": "QryType",
+      "SqlType": "varchar",
+      "MaxLength": 100,
+      "IsOutput": false
+    },
+    {
+      "Name": "CreatedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "BindGrid": [
+      {
+        "Name": "DesgID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "DesgCode",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "DesgName",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      }
+    ],
+    "Search": [
+      {
+        "Name": "DesgID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "DesgCode",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "DesgName",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      }
+    ],
+    "CheckExist": [
+      {
+        "Name": "DesgID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "DesgCode",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "DesgName",
+        "SqlType": "varchar(200)",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      }
+    ]
+  }
+}

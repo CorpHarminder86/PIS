@@ -1,0 +1,32 @@
+@* Permission-driven menu. Phase 1+ trims items by the user's PageAccess /
+   SubPageAccess claims (HasPageAccess) — replacing the legacy InnerSite.master
+   + Menu.ascx menu builder. *@
+
+<MudNavMenu Color="Color.Primary" Bordered="true">
+    <MudNavLink Href="/" Match="NavLinkMatch.All" Icon="@Icons.Material.Filled.Dashboard">
+        Dashboard
+    </MudNavLink>
+
+    <MudNavGroup Title="Masters" Icon="@Icons.Material.Filled.Storage" Expanded="false">
+        <MudNavLink Href="/masters/countries" Icon="@Icons.Material.Filled.Public">
+            Countries
+        </MudNavLink>
+        @foreach (var (title, href) in KapoorPis.Blazor.Generated.GeneratedMasterNav.Items)
+        {
+            <MudNavLink Href="@href" Icon="@Icons.Material.Filled.List">@title</MudNavLink>
+        }
+    </MudNavGroup>
+
+    <MudNavGroup Title="Employee" Icon="@Icons.Material.Filled.Badge" Expanded="false" Disabled="true">
+        <MudNavLink Href="#">Coming in Phase 2</MudNavLink>
+    </MudNavGroup>
+    <MudNavGroup Title="Leave & Attendance" Icon="@Icons.Material.Filled.EventAvailable" Disabled="true">
+        <MudNavLink Href="#">Coming in Phase 3</MudNavLink>
+    </MudNavGroup>
+    <MudNavGroup Title="Salary & Payroll" Icon="@Icons.Material.Filled.Payments" Disabled="true">
+        <MudNavLink Href="#">Coming in Phase 4</MudNavLink>
+    </MudNavGroup>
+    <MudNavGroup Title="Reports" Icon="@Icons.Material.Filled.Assessment" Expanded="false">
+        <MudNavLink Href="/reports" Icon="@Icons.Material.Filled.Description">All Reports</MudNavLink>
+    </MudNavGroup>
+</MudNavMenu>

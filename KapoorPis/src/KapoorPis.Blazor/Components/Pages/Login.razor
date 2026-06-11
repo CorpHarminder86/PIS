@@ -1,0 +1,79 @@
+@page "/login"
+@layout EmptyLayout
+@inject AppAuthService AuthService
+@inject NavigationManager Nav
+@inject ISnackbar Snackbar
+
+<PageTitle>Sign in · Kapoor PIS</PageTitle>
+
+<div class="login-wrapper">
+    <MudPaper Elevation="4" Class="pa-8" Style="max-width:420px;width:100%;">
+        <div class="d-flex justify-center mb-4">
+            <MudImage Src="images/title1_Merino.gif" Height="48" Alt="Merino" ObjectFit="ObjectFit.Contain" />
+        </div>
+        <MudText Typo="Typo.h5" Align="Align.Center" GutterBottom="true">Kapoor PIS</MudText>
+        <MudText Typo="Typo.body2" Align="Align.Center" Class="mud-text-secondary mb-6">
+            Sign in to continue
+        </MudText>
+
+        <EditForm Model="_model" OnValidSubmit="SubmitAsync">
+            <DataAnnotationsValidator />
+            <MudTextField @bind-Value="_model.Username" Label="Username"
+                          Variant="Variant.Outlined" Class="mb-4"
+                          Adornment="Adornment.Start" AdornmentIcon="@Icons.Material.Filled.Person"
+                          Required="true" RequiredError="Username is required" />
+            <MudTextField @bind-Value="_model.Password" Label="Password"
+                          Variant="Variant.Outlined" InputType="InputType.Password" Class="mb-2"
+                          Adornment="Adornment.Start" AdornmentIcon="@Icons.Material.Filled.Lock"
+                          Required="true" RequiredError="Password is required" />
+
+            <MudButton ButtonType="ButtonType.Submit" Variant="Variant.Filled" Color="Color.Primary"
+                       FullWidth="true" Size="Size.Large" Class="mt-4" Disabled="_busy">
+                @if (_busy)
+                {
+                    <MudProgressCircular Class="ms-n1" Size="Size.Small" Indeterminate="true" />
+                    <span class="ms-2">Signing in…</span>
+                }
+                else
+                {
+                    <span>Sign in</span>
+                }
+            </MudButton>
+        </EditForm>
+    </MudPaper>
+</div>
+
+@code {
+    private readonly LoginModel _model = new();
+    private bool _busy;
+
+    [SupplyParameterFromQuery(Name = "returnUrl")]
+    private string? ReturnUrl { get; set; }
+
+    private async Task SubmitAsync()
+    {
+        _busy = true;
+        try
+        {
+            var ok = await AuthService.LoginAsync(_model.Username, _model.Password);
+            if (ok)
+                Nav.NavigateTo(string.IsNullOrWhiteSpace(ReturnUrl) ? "/" : ReturnUrl!, forceLoad: false);
+            else
+                Snackbar.Add("Invalid username or password.", Severity.Error);
+        }
+        catch
+        {
+            Snackbar.Add("Unable to reach the API. Is KapoorPis.Api running?", Severity.Error);
+        }
+        finally
+        {
+            _busy = false;
+        }
+    }
+
+    private sealed class LoginModel
+    {
+        public string Username { get; set; } = string.Empty;
+        public string Password { get; set; } = string.Empty;
+    }
+}

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <!-- Community port of Microsoft Report Viewer (namespace Microsoft.Reporting.NETCore).
+         Validate fonts/GDI on the deployment OS (migration plan risk #3). -->
+    <PackageReference Include="ReportViewerCore.NETCore" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\KapoorPis.Domain\KapoorPis.Domain.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- The 121 legacy .rdlc definitions, reused byte-for-byte (plan: reuse over rewrite). -->
+    <Content Include="Reports\**\*.rdlc" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

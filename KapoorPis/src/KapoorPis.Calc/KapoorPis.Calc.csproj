@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\KapoorPis.Domain\KapoorPis.Domain.csproj" />
+  </ItemGroup>
+</Project>

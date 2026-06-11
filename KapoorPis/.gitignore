@@ -1,0 +1,29 @@
+# .NET build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+
+# User-specific / IDE
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.idea/
+*.rsuser
+
+# Rider / VS Code
+.vscode/
+*.DotSettings.user
+
+# Local secrets (DO NOT COMMIT real secrets)
+appsettings.*.Local.json
+secrets.json
+
+# Test results
+[Tt]est[Rr]esult*/
+*.trx
+coverage*.json
+coverage*.xml

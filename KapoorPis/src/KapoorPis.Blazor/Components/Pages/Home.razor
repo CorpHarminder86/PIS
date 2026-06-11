@@ -1,0 +1,48 @@
+@page "/"
+@attribute [Authorize]
+
+<PageTitle>Dashboard · Kapoor PIS</PageTitle>
+
+<MudText Typo="Typo.h4" GutterBottom="true">Dashboard</MudText>
+<MudText Typo="Typo.body1" Class="mb-6">
+    Welcome to the modernized Kapoor PIS (.NET 10 · Blazor · Merino theme).
+</MudText>
+
+<MudGrid>
+    <MudItem xs="12" sm="6" md="3">
+        <MudCard Elevation="2">
+            <MudCardContent>
+                <MudText Typo="Typo.overline">Masters</MudText>
+                <MudText Typo="Typo.h5">Phase 1</MudText>
+                <MudText Typo="Typo.body2" Class="mud-text-secondary">Country slice live</MudText>
+            </MudCardContent>
+        </MudCard>
+    </MudItem>
+    <MudItem xs="12" sm="6" md="3">
+        <MudCard Elevation="2">
+            <MudCardContent>
+                <MudText Typo="Typo.overline">REST API</MudText>
+                <MudText Typo="Typo.h5">Dapper</MudText>
+                <MudText Typo="Typo.body2" Class="mud-text-secondary">Stored procedures (frozen)</MudText>
+            </MudCardContent>
+        </MudCard>
+    </MudItem>
+    <MudItem xs="12" sm="6" md="3">
+        <MudCard Elevation="2">
+            <MudCardContent>
+                <MudText Typo="Typo.overline">Reports</MudText>
+                <MudText Typo="Typo.h5">RDLC</MudText>
+                <MudText Typo="Typo.body2" Class="mud-text-secondary">Reused server-side (Phase 5)</MudText>
+            </MudCardContent>
+        </MudCard>
+    </MudItem>
+    <MudItem xs="12" sm="6" md="3">
+        <MudCard Elevation="2">
+            <MudCardContent>
+                <MudText Typo="Typo.overline">Auth</MudText>
+                <MudText Typo="Typo.h5">JWT</MudText>
+                <MudText Typo="Typo.body2" Class="mud-text-secondary">Custom RBAC preserved</MudText>
+            </MudCardContent>
+        </MudCard>
+    </MudItem>
+</MudGrid>

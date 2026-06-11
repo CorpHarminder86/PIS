@@ -1,0 +1,46 @@
+{
+  "SpName": "ED_Master_AttendanceType_All",
+  "Parameters": [
+    {
+      "Name": "QryType",
+      "SqlType": "varchar",
+      "MaxLength": 100,
+      "IsOutput": false
+    },
+    {
+      "Name": "CreatedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "BindGrid": [
+      {
+        "Name": "AttTypID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "Description",
+        "SqlType": "varchar(50)",
+        "IsNullable": true
+      },
+      {
+        "Name": "Attend_type",
+        "SqlType": "varchar(2)",
+        "IsNullable": true
+      },
+      {
+        "Name": "Attend_flag",
+        "SqlType": "varchar(2)",
+        "IsNullable": true
+      },
+      {
+        "Name": "Accounting_yn",
+        "SqlType": "varchar(1)",
+        "IsNullable": true
+      }
+    ]
+  }
+}

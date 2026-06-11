@@ -1,0 +1,181 @@
+{
+  "SpName": "ED_Master_CustomGroupParentChildLinking_All",
+  "Parameters": [
+    {
+      "Name": "CCstmGroupId",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "PCstmGroupId",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "CreatedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    },
+    {
+      "Name": "ModifiedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    },
+    {
+      "Name": "IsDeleted",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "Id",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "Rname",
+      "SqlType": "varchar",
+      "MaxLength": 100,
+      "IsOutput": false
+    },
+    {
+      "Name": "RId",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "QryType",
+      "SqlType": "varchar",
+      "MaxLength": 30,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "BindTree": [
+      {
+        "Name": "CstmGroupId",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "GrpName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "BindGrid": [
+      {
+        "Name": "CstmGroupId",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "GrpName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "BindParent": [
+      {
+        "Name": "CstmGroupId",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "GrpName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "BindParentGroup": [
+      {
+        "Name": "CstmGroupId",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "GrpName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "BindChildGroup": [
+      {
+        "Name": "CstmGroupId",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "GrpName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "CheckExists": [
+      {
+        "Name": "CstmGroupId",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "GrpName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "BindCstmGroupMst": [
+      {
+        "Name": "CstmGroupId",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "GrpName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "BindChild": [
+      {
+        "Name": "CstmGroupId",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "GrpName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "Update": [
+      {
+        "Name": "CstmGroupId",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "GrpName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "Insert": [
+      {
+        "Name": "CstmGroupId",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "GrpName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ]
+  }
+}

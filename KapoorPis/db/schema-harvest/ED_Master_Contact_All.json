@@ -1,0 +1,616 @@
+{
+  "SpName": "ED_Master_Contact_All",
+  "Parameters": [
+    {
+      "Name": "Id",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "TypId",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "CompID",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "CompAddTypID",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "EmpID",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "EmpAddTypID",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "ContCode",
+      "SqlType": "varchar",
+      "MaxLength": 20,
+      "IsOutput": false
+    },
+    {
+      "Name": "ContName",
+      "SqlType": "varchar",
+      "MaxLength": 200,
+      "IsOutput": false
+    },
+    {
+      "Name": "MbIsd",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "Mbno",
+      "SqlType": "varchar",
+      "MaxLength": 20,
+      "IsOutput": false
+    },
+    {
+      "Name": "PhIsd",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "PhStd",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "PhNo",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "ExtNo",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "FaxNo",
+      "SqlType": "varchar",
+      "MaxLength": 150,
+      "IsOutput": false
+    },
+    {
+      "Name": "EmailId",
+      "SqlType": "varchar",
+      "MaxLength": 150,
+      "IsOutput": false
+    },
+    {
+      "Name": "QryType",
+      "SqlType": "varchar",
+      "MaxLength": 100,
+      "IsOutput": false
+    },
+    {
+      "Name": "CreatedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "BindGrid": [
+      {
+        "Name": "AddContName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompShortName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompAddTypCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompAddTypName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpAddTypCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpAddTypName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ContFor",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpCodeName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpComp",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "MsContID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "TypID",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompAddTypId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpAddTypId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "ContCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ContName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "MbIsd",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Mbno",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "PhIsd",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "PhStd",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "PhNo",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ExtNo",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "FaxNo",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmailId",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "CompBindGrid": [
+      {
+        "Name": "AddContName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompShortName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompAddTypCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompAddTypName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpAddTypCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpAddTypName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ContFor",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpCodeName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpComp",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "MsContID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "TypID",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompAddTypId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpAddTypId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "ContCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ContName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "MbIsd",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Mbno",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "PhIsd",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "PhStd",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "PhNo",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ExtNo",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "FaxNo",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmailId",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "CheckExist": [
+      {
+        "Name": "AddContName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompShortName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompAddTypCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompAddTypName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpAddTypCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpAddTypName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ContFor",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpCodeName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpComp",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "MsContID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "TypID",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "CompAddTypId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmpAddTypId",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "ContCode",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ContName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "MbIsd",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Mbno",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "PhIsd",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "PhStd",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "PhNo",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ExtNo",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "FaxNo",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "EmailId",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ]
+  }
+}

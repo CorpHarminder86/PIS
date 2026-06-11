@@ -1,0 +1,277 @@
+{
+  "SpName": "ED_Master_RollCategory_All",
+  "Parameters": [
+    {
+      "Name": "id",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "RollId",
+      "SqlType": "int",
+      "MaxLength": 4,
+      "IsOutput": false
+    },
+    {
+      "Name": "Code",
+      "SqlType": "varchar",
+      "MaxLength": 10,
+      "IsOutput": false
+    },
+    {
+      "Name": "Name",
+      "SqlType": "varchar",
+      "MaxLength": 200,
+      "IsOutput": false
+    },
+    {
+      "Name": "IsActive",
+      "SqlType": "bit",
+      "MaxLength": 1,
+      "IsOutput": false
+    },
+    {
+      "Name": "QryType",
+      "SqlType": "varchar",
+      "MaxLength": 100,
+      "IsOutput": false
+    },
+    {
+      "Name": "CreatedBy",
+      "SqlType": "varchar",
+      "MaxLength": 50,
+      "IsOutput": false
+    }
+  ],
+  "ResultShapes": {
+    "BindGrid": [
+      {
+        "Name": "RCatID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "RollID",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsActive",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "RollName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "Search": [
+      {
+        "Name": "RCatID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "RollID",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsActive",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "RollName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "CheckExist": [
+      {
+        "Name": "RCatID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "RollID",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsActive",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "RollName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ],
+    "CheckExistEdit": [
+      {
+        "Name": "RCatID",
+        "SqlType": "int",
+        "IsNullable": false
+      },
+      {
+        "Name": "RollID",
+        "SqlType": "int",
+        "IsNullable": true
+      },
+      {
+        "Name": "Code",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "Name",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "IsActive",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "Isdeleted",
+        "SqlType": "bit",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "CreatedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedOn",
+        "SqlType": "datetime",
+        "IsNullable": true
+      },
+      {
+        "Name": "ModifiedBy",
+        "SqlType": "varchar",
+        "IsNullable": true
+      },
+      {
+        "Name": "RollName",
+        "SqlType": "varchar",
+        "IsNullable": true
+      }
+    ]
+  }
+}
